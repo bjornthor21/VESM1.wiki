@@ -1,0 +1,1 @@
+_Bjössi_ Tækniskólinn, Tölvubraut._
