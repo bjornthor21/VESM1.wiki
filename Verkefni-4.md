@@ -1,4 +1,3 @@
-# Verkefni 4
 
 ## Simon Says
 ![](https://github.com/bjornthor21/VESM1/blob/main/Verkefni%204/simonsays/myndir-simon/20210921_132239.jpg)
