@@ -14,3 +14,10 @@
 ---
 
 ![](https://github.com/bjornthor21/VESM1/blob/main/Verkefni%204/simonsays/myndir-simon/20210921_132255.jpg)
+
+---
+
+## sketch
+
+![](https://github.com/bjornthor21/VESM1/blob/main/Verkefni%204/sketch/simnBox_git.svg)
+
