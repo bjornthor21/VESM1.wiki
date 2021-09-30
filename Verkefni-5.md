@@ -57,4 +57,7 @@
   5Nm * 5Nm = 25Nm
 
 * torque-ið er 25Nm
+
+* (snúningshraði) (60/12) * (60/12) = 5 * 5 = 25
 * (Snúningshraði) 1000/25 = 40RPM
+* (snúnngshraði) því gear reduction-ið er 25 sem þýðir að hraðinn er 25 sinnum hægari en input hraðinn
