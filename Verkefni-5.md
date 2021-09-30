@@ -8,9 +8,46 @@
 * svissa pólunum (þar sem + var setja - og þar sem - var setja +)
 
 ## 5.2
-* gert í tíma
-* gert í tíma
+
+* gert í tíma.
+* gert í tíma.
 
 ## 5.3
 
-* munurinn á batteríi og 
+* munurinn á batteríi og rafþétti er að orkan úr batteríi verður til við efnahvarf, en orkan úr rafþétti er geymd í rafsviði. batterí getur líka geymt orku mun betur og lengur en rafþéttir
+
+* PD þéttar eru með + og - og þá þarf að tengja rétt til þess að þeir virka þ.e setja + í + og - í - NPD þéttar geta verið tengdir á báðar vegur. 
+
+* þeir geta gert power supply-ið stöðugt og filter-að út voltage spike og drop. 
+
+## 5.4 
+
+* gert í tíma.
+
+## 5.5
+
+* (Free Current) magn straums sem mótorinn dregur þegar hann er ekki undir neinu álagi
+* (Stall Current) magn straums sem mótorinn dregur þegat hann er fastur (stalled)
+
+## 5.6
+
+* 3-12V 
+* 11500 RPM
+* 70mA
+* 800 mA
+* 2 mm
+
+## 5.7
+
+* kraftur sem fer í hring. torque er snúningskraftur 
+
+## 5.8
+
+* Torque = Force * Distance = 
+* 0.1 * 0.5 = 0.05 Newton-Meters 
+
+## 5.9
+
+* 10 kg
+
+
