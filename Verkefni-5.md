@@ -62,3 +62,7 @@
  (60/12) * (60/12) = 5 * 5 = 25
  1000/25 = 40RPM
  því gear reduction-ið er 25 sem þýðir að hraðinn er 25 sinnum hægari en input hraðinn
+
+## 5.11
+
+* því meira sem torque-ið er því meiri straum dregur mótorinn og öfugt
