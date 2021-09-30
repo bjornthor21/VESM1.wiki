@@ -56,5 +56,5 @@
   1Nm * 5 = 5Nm 
   5Nm * 5Nm = 25Nm
 
-* svarið er 25Nm
-
+* torque-ið er 25Nm
+* (Snúningshraði) 1000/25 = 40RPM
