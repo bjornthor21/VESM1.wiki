@@ -17,4 +17,4 @@
 ![](https://github.com/bjornthor21/VESM1/blob/main/verkefni%206/20211012_141426.jpg)
 ---
 vídjó
-![]()
+![](https://github.com/bjornthor21/VESM1/blob/main/verkefni%206/20211012_143141.mp4)
